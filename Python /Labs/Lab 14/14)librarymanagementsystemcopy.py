@@ -1,9 +1,4 @@
-print("-------------------------------")
-print("Library Book Management System")
-print("Developed by: Lovish Goyal")
-print("--------------------------------")
 
-# Initial collections
 books = [
     ("Python Basics", "John", 2023, "Programming"),
     ("Cloud Computing", "Aman", 2024, "Cloud")
@@ -23,7 +18,7 @@ while True:
 
     choice = input("Enter your choice (1-6): ")
 
-    # 1. View Books
+   
     if choice == "1": 
         if len(books) == 0:
             print("No books available.")
@@ -39,7 +34,7 @@ while True:
 
             print("Total books:", len(books))
 
-    # 2. Add Book
+   
     elif choice == "2":
         title = input("Enter book title: ").strip()
         author = input("Enter author name: ").strip()
@@ -57,7 +52,7 @@ while True:
         else:
             print("ERROR: All fields are mandatory.")
 
-    # 3. View Categories
+  
     elif choice == "3":
         print("\nLibrary Categories:")
         for category in sorted(library_categories):
@@ -65,7 +60,7 @@ while True:
 
         print("Total categories:", len(library_categories))
 
-    # 4. Add Wishlist
+    
     elif choice == "4":
         category = input("Enter requested category: ").strip()
 
@@ -75,7 +70,7 @@ while True:
         else:
             print("ERROR: Category cannot be empty.")
 
-    # 5. Gap Analysis
+    
     elif choice == "5":
         already_in_stock = library_categories & student_wishlist
         purchase_needed = student_wishlist - library_categories
@@ -86,11 +81,11 @@ while True:
         print("Purchase Needed:", purchase_needed)
         print("Full Combined Coverage:", full_coverage)
 
-    # 6. Exit
+   
     elif choice == "6":
         print("Thank you! Goodbye!")
         break
 
-    # Invalid choice
+  
     else:
         print("INVALID: Enter a number from 1 to 6.")
