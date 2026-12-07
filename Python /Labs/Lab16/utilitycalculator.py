@@ -1,105 +1,35 @@
-print("Utility Calculator")
-# ==============================================================================
-# 1) Modular Arithmetic Engine Functions:-
-# ==============================================================================
-
 def format_number(n):
-    """
-    Helper function to format a number.
-    Returns an integer if the value has no decimal part, otherwise a float.
-    """
     if n is None:
         return None
-    try:
-        val = float(n)
-        if val.is_integer():
-            return int(val)
-        return val
-    except (ValueError, TypeError):
-        return None
-
+    if isinstance(n, float) and n.is_integer():
+        return int(n)
+    return n
 
 def add(a, b):
-    """Returns a + b formatted."""
-    try:
-        val_a = float(a)
-        val_b = float(b)
-        return format_number(val_a + val_b)
-    except (ValueError, TypeError):
-        return None
-
+    return format_number(a + b)
 
 def subtract(a, b):
-    """Returns a - b formatted."""
-    try:
-        val_a = float(a)
-        val_b = float(b)
-        return format_number(val_a - val_b)
-    except (ValueError, TypeError):
-        return None
-
+    return format_number(a - b)
 
 def multiply(a, b):
-    """Returns a * b formatted."""
-    try:
-        val_a = float(a)
-        val_b = float(b)
-        return format_number(val_a * val_b)
-    except (ValueError, TypeError):
-        return None
-
+    return format_number(a * b)
 
 def divide(a, b):
-    """
-    Returns a / b formatted.
-    Defensive check: returns None if b == 0 to prevent crash.
-    """
-    try:
-        val_a = float(a)
-        val_b = float(b)
-        if val_b == 0:
-            return None
-        return format_number(val_a / val_b)
-    except (ValueError, TypeError):
+    if b == 0:
         return None
-
+    return format_number(a / b)
 
 def modulus(a, b):
-    """
-    Returns a % b formatted.
-    Defensive check: returns None if b == 0 to prevent crash.
-    """
-    try:
-        val_a = float(a)
-        val_b = float(b)
-        if val_b == 0:
-            return None
-        return format_number(val_a % val_b)
-    except (ValueError, TypeError):
+    if b == 0:
         return None
-
+    return format_number(a % b)
 
 def power(base, exp=2):
-    """
-    Computes base ** exp with a default argument exp=2.
-    If exp is omitted, it squares the base.
-    """
-    try:
-        val_base = float(base)
-        val_exp = float(exp)
-        return format_number(val_base ** val_exp)
-    except (ValueError, TypeError):
-        return None
-
-
-# ==============================================================================
-# 2) Main Application Loop & Session Management:-
-# ==============================================================================
+    return format_number(base ** exp)
 
 def display_menu():
-    """Prints the main interactive menu."""
     print("================================================")
-    print("      ENTERPRISE MODULAR UTILITY CALCULATOR by Lovish Goyal  ")
+    print("        ENTERPRISE MODULAR UTILITY CALCULATOR")
     print("================================================")
     print("Select an operation:")
     print("1. Addition (+)")
@@ -111,7 +41,6 @@ def display_menu():
     print("7. View Calculation History")
     print("8. Exit")
 
-
 def main():
     history = []
 
@@ -119,92 +48,67 @@ def main():
         display_menu()
         choice = input("\nEnter your choice (1-8): ").strip()
 
-        # Exit program cleanly
-        if choice == '8':
+        if choice == "8":
             print("\nExiting Enterprise Utility Service. Goodbye!")
             break
 
-        # View Calculation History
-        elif choice == '7':
+        elif choice == "7":
             print("\n--- Session History Ledger ---")
             if not history:
                 print("No calculations performed yet.")
             else:
-                for idx, entry in enumerate(history, 1):
-                    print(f"{idx}. {entry}")
+                for idx in range(len(history)):
+                    print(str(idx + 1) + ". " + history[idx])
             print()
-            continue
 
-        # Operations requiring two numbers (Choices 1-5)
-        elif choice in ['1', '2', '3', '4', '5']:
-            try:
-                num1_raw = input("Enter first number: ")
-                num2_raw = input("Enter second number: ")
-                num1 = float(num1_raw)
-                num2 = float(num2_raw)
-            except ValueError:
-                print("\n[ERROR] Invalid numeric input. Please try again.\n")
-                continue
+        elif choice in ["1", "2", "3", "4", "5"]:
+            num1 = float(input("Enter first number: "))
+            num2 = float(input("Enter second number: "))
 
             num1_s = format_number(num1)
             num2_s = format_number(num2)
 
-            op_map = {
-                '1': ('+', add),
-                '2': ('-', subtract),
-                '3': ('*', multiply),
-                '4': ('/', divide),
-                '5': ('%', modulus)
-            }
-
-            symbol, func = op_map[choice]
-            result = func(num1, num2)
+            if choice == "1":
+                symbol = "+"
+                result = add(num1, num2)
+            elif choice == "2":
+                symbol = "-"
+                result = subtract(num1, num2)
+            elif choice == "3":
+                symbol = "*"
+                result = multiply(num1, num2)
+            elif choice == "4":
+                symbol = "/"
+                result = divide(num1, num2)
+            elif choice == "5":
+                symbol = "%"
+                result = modulus(num1, num2)
 
             if result is None:
-                if choice in ['4', '5'] and num2 == 0:
-                    print("\n[ERROR] Division or modulus by zero is undefined.\n")
-                else:
-                    print("\n[ERROR] Calculation failed.\n")
-                continue
+                print("\n[ERROR] Division or modulus by zero is undefined.\n")
+            else:
+                entry = str(num1_s) + " " + symbol + " " + str(num2_s) + " = " + str(result)
+                history.append(entry)
+                print("\n[RESULT] " + entry + "\n")
 
-            entry = f"{num1_s} {symbol} {num2_s} = {result}"
-            history.append(entry)
-            print(f"\nResult: {entry}\n")
-
-        # Exponentiation (Choice 6 - supports default exp=2)
-        elif choice == '6':
-            try:
-                base_raw = input("Enter base number: ")
-                base = float(base_raw)
-            except ValueError:
-                print("\n[ERROR] Invalid numeric input for base. Please try again.\n")
-                continue
-
+        elif choice == "6":
+            base = float(input("Enter base number: "))
             exp_raw = input("Enter exponent (press Enter to default to 2): ").strip()
             base_s = format_number(base)
 
             if exp_raw == "":
                 result = power(base)
-                entry = f"{base_s} ^ 2 = {result}"
+                entry = str(base_s) + " ^ 2 = " + str(result)
             else:
-                try:
-                    exp = float(exp_raw)
-                except ValueError:
-                    print("\n[ERROR] Invalid numeric input for exponent. Please try again.\n")
-                    continue
+                exp = float(exp_raw)
                 result = power(base, exp)
-                entry = f"{base_s} ^ {format_number(exp)} = {result}"
-
-            if result is None:
-                print("\n[ERROR] Calculation resulted in an undefined or complex value.\n")
-                continue
+                entry = str(base_s) + " ^ " + str(format_number(exp)) + " = " + str(result)
 
             history.append(entry)
-            print(f"\nResult: {entry}\n")
+            print("\n[RESULT] " + entry + "\n")
 
         else:
             print("\n[ERROR] Invalid option selected. Please choose between 1 and 8.\n")
 
-
-if __name__ == "__main__":6
-main()
+if __name__ == "__main__":
+    main()

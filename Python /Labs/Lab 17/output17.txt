@@ -1,0 +1,61 @@
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 1
+Roll No: 101 | Name: Alice | Marks: [85, 90, 78] | Total: 253 | Average: 84.33
+Roll No: 102 | Name: Bob | Marks: [92, 88, 95] | Total: 275 | Average: 91.67
+
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 2
+Enter Roll Number: 103
+Enter Name: Lovish
+Enter marks for Subject 1: 88
+Enter marks for Subject 2: 91
+Enter marks for Subject 3: 85
+Success: Student Lovish added successfully!
+
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 2
+Enter Roll Number: 101
+Enter Name: Duplicate
+Enter marks for Subject 1: 70
+Enter marks for Subject 2: 75
+Enter marks for Subject 3: 80
+Error: Student with roll number 101 already exists!
+
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 3
+Enter Roll Number to search: 103
+Roll No: 103 | Name: Lovish | Marks: [88, 91, 85] | Total: 264 | Average: 88.00
+
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 1
+Roll No: 101 | Name: Alice | Marks: [85, 90, 78] | Total: 253 | Average: 84.33
+Roll No: 102 | Name: Bob | Marks: [92, 88, 95] | Total: 275 | Average: 91.67
+Roll No: 103 | Name: Lovish | Marks: [88, 91, 85] | Total: 264 | Average: 88.00
+
+--- Student Records Menu ---
+1. Display All Students
+2. Add New Student
+3. Search Student
+4. Exit
+Enter your choice (1-4): 4
+Thank you for using Student Records Handling. Goodbye!

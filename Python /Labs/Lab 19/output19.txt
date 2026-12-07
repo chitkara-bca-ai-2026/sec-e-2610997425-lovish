@@ -1,0 +1,20 @@
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+Enter your choice: 1
+Enter your notes: Complete Python file handling lab exercises.
+Notes saved successfully.
+
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+Enter your choice: 2
+
+--- Saved Notes ---
+Complete Python file handling lab exercises.
+
+1. Write / Save Notes
+2. View Saved Notes
+3. Exit
+Enter your choice: 3
+Goodbye!

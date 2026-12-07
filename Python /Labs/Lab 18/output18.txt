@@ -1,0 +1,19 @@
+1. Calculate Factorial
+2. Generate Fibonacci Series
+3. Exit
+Enter your choice: 1
+Enter a non-negative integer: 5
+Factorial of 5 is 120
+
+1. Calculate Factorial
+2. Generate Fibonacci Series
+3. Exit
+Enter your choice: 2
+Enter number of terms: 7
+Fibonacci series: 0 1 1 2 3 5 8
+
+1. Calculate Factorial
+2. Generate Fibonacci Series
+3. Exit
+Enter your choice: 3
+Goodbye!

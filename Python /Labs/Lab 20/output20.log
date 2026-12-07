@@ -1,0 +1,38 @@
+Add Log Entry
+Display Complete Log
+Exit Enter your choice: 2
+--- Daily Log (3 entries) ---
+
+09:00 - Office opened
+
+10:30 - Team meeting held
+
+13:00 - Lunch break
+
+Add Log Entry
+
+Display Complete Log
+
+Exit Enter your choice: 1 Enter log message: 15:45 - Client call completed Log entry added successfully.
+
+Add Log Entry
+
+Display Complete Log
+
+Exit Enter your choice: 2
+
+--- Daily Log (4 entries) ---
+
+09:00 - Office opened
+
+10:30 - Team meeting held
+
+13:00 - Lunch break
+
+15:45 - Client call completed
+
+Add Log Entry
+
+Display Complete Log
+
+Exit Enter your choice: 3 Goodbye!

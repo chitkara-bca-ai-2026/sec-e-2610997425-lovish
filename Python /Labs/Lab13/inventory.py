@@ -1,21 +1,50 @@
-inventory = ['book', 'pen', 'eraser', 'ruler']
+inventory = ["Notebook", "Pen", "Eraser", "Ruler"]
+
+print("=========================================")
+print("        INVENTORY CONTROL SYSTEM")
+print("=========================================")
 
 while True:
-    choice = input("Choose one:\n1. Add item\n2. Remove item\n3. View inventory\n4. Exit\n")
-    if choice == '1':
-        p=input("Enter the item to add: ")
-        inventory.append(p.title())
-        print("added")
-    elif choice==2:
-        p=input("Enter the item to remove: ")
-        if p.title() in inventory:
-            inventory.remove(p.title())
-            print("removed")
-    elif choice == '3':
+    print("\nSelect an operation:")
+    print("1. View Inventory")
+    print("2. Add Item")
+    print("3. Remove Item")
+    print("4. Sort Inventory")
+    print("5. Exit")
+
+    choice = input("\nEnter your choice (1-5): ").strip()
+
+    if choice == "1":
+        print("\n--- Current Inventory ---")
         for i in range(len(inventory)):
-            print(f"{i+1}. {inventory[i]}")
-    elif choice == '4':
-       print("exiting...")
-       break
+            print(str(i + 1) + ". " + inventory[i])
+
+    elif choice == "2":
+        item = input("Enter item name to add: ").strip()
+        if item:
+            inventory.append(item)
+            print('[SUCCESS] "' + item + '" added to inventory.')
+        else:
+            print("[ERROR] Item name cannot be empty.")
+
+    elif choice == "3":
+        item = input("Enter item name to remove: ").strip()
+        if item in inventory:
+            inventory.remove(item)
+            print('[SUCCESS] "' + item + '" removed from inventory.')
+        else:
+            print('[ERROR] "' + item + '" not found in inventory.')
+
+    elif choice == "4":
+        inventory.sort()
+        print("\n[SUCCESS] Inventory sorted alphabetically.")
+        print("Updated Inventory:")
+        for i in range(len(inventory)):
+            print(str(i + 1) + ". " + inventory[i])
+
+    elif choice == "5":
+        print("\nExiting Inventory Control System. Goodbye!")
+        break
+
     else:
-        print("invalid inventory")
+        print("\n[ERROR] Invalid choice! Please enter a number between 1 and 5.")

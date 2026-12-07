@@ -1,0 +1,86 @@
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 1
+
+Available Books:
+Title: Python Basics
+Author: John
+Year: 2023
+Category: Programming
+------------------
+Title: Cloud Computing
+Author: Aman
+Year: 2024
+Category: Cloud
+------------------
+Total books: 2
+
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 2
+Enter book title: Deep Learning
+Enter author name: Neha
+Enter publication year: 2025
+Enter category: Data Science
+SUCCESS: Book added!
+
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 3
+
+Library Categories:
+AI
+Cloud
+Data Science
+Programming
+Total categories: 4
+
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 4
+Enter requested category: Machine Learning
+SUCCESS: Added to wishlist!
+
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 5
+
+===== GAP ANALYSIS =====
+Already in Stock: {'AI'}
+Purchase Needed: {'Cybersecurity', 'Machine Learning'}
+Full Combined Coverage: {'AI', 'Cloud', 'Cybersecurity', 'Data Science', 'Machine Learning', 'Programming'}
+
+===== LIBRARY MENU =====
+1. View Books
+2. Add Book
+3. View Categories
+4. Add Wishlist
+5. Gap Analysis
+6. Exit
+Enter your choice (1-6): 6
+Thank you! Goodbye!

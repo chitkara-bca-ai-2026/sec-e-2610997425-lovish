@@ -1,0 +1,63 @@
+Select an operation:
+1. View All Students
+2. Search Student by Roll Number
+3. Register New Student
+4. Update Student Details
+5. View Academic Performance
+6. Delete Student Record
+7. Exit
+
+Enter your choice (1-7): 5
+Enter Roll Number for Academic Performance: 104
+
+================ ACADEMIC REPORT ================
+Student Name : Simran (Roll: 104)
+Subject Marks: [88, 91, 84]
+Total Marks  : 263 / 300
+Average Marks: 87.67%
+Final Result : PASS
+=================================================
+
+Select an operation:
+1. View All Students
+2. Search Student by Roll Number
+3. Register New Student
+4. Update Student Details
+5. View Academic Performance
+6. Delete Student Record
+7. Exit
+
+Enter your choice (1-7): 6
+Enter Roll Number to delete: 103
+
+[SUCCESS] Record for 'Karan' (Roll No: 103) deleted successfully.
+
+Select an operation:
+1. View All Students
+2. Search Student by Roll Number
+3. Register New Student
+4. Update Student Details
+5. View Academic Performance
+6. Delete Student Record
+7. Exit
+
+Enter your choice (1-7): 1
+
+--- Enrolled Student Records ---
+Roll No: 101 | Name: Aman | Branch: BCA AI | Sem: 2 | Marks: [85, 90, 78]
+Roll No: 102 | Name: Riya | Branch: BCA AI | Sem: 1 | Marks: [92, 88, 95]
+Roll No: 104 | Name: Simran | Branch: BCA AI | Sem: 1 | Marks: [88, 91, 84]
+Total Enrolled Students: 3
+
+Select an operation:
+1. View All Students
+2. Search Student by Roll Number
+3. Register New Student
+4. Update Student Details
+5. View Academic Performance
+6. Delete Student Record
+7. Exit
+
+Enter your choice (1-7): 7
+
+Thank you for using Student Information System. Goodbye!

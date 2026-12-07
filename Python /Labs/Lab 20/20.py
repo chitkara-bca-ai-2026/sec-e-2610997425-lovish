@@ -2,7 +2,7 @@ import os
 
 FILENAME = "daily_log.txt"
 
-# Pre-populate the file with sample entries (only if it doesn't exist yet)
+
 if not os.path.exists(FILENAME):
     with open(FILENAME, "w") as f:
         f.write("09:00 - Office opened\n")
