@@ -1,0 +1,43 @@
+================================================
+              SALES DATA ANALYSIS
+================================================
+
+--- 1. All Sales Transactions ---
+Txn_ID Customer       City    Category  Amount
+  T101     Aman      Delhi Electronics    3200
+  T102     Riya       Pune  Stationery     450
+  T103    Karan      Delhi   Furniture    4500
+  T104     Neha Chandigarh Electronics    1800
+  T105   Vikram       Pune Electronics    2600
+  T106   Simran      Delhi  Stationery     750
+  T107    Kabir Chandigarh   Furniture    3900
+  T108   Ananya       Pune  Stationery    1200
+
+Dataset Shape: (8, 5)
+First 5 Rows :
+Txn_ID Customer       City    Category  Amount
+  T101     Aman      Delhi Electronics    3200
+  T102     Riya       Pune  Stationery     450
+  T103    Karan      Delhi   Furniture    4500
+  T104     Neha Chandigarh Electronics    1800
+  T105   Vikram       Pune Electronics    2600
+
+Enter minimum amount to filter: 1500
+
+--- 2. Transactions with Amount >= 1500.00 ---
+Txn_ID Customer       City    Category  Amount
+  T101     Aman      Delhi Electronics    3200
+  T103    Karan      Delhi   Furniture    4500
+  T104     Neha Chandigarh Electronics    1800
+  T105   Vikram       Pune Electronics    2600
+  T107    Kabir Chandigarh   Furniture    3900
+Total Matching Records: 5
+
+Enter City name to filter: Delhi
+
+--- 3. Transactions in 'Delhi' with Amount >= 1500.00 ---
+Txn_ID Customer  City    Category  Amount
+  T101     Aman Delhi Electronics    3200
+  T103    Karan Delhi   Furniture    4500
+Total Matching Records: 2
+```[cite: 4]

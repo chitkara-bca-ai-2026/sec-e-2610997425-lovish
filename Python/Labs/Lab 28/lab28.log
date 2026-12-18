@@ -1,0 +1,42 @@
+================================================
+       EMPLOYEE RECORD MANAGEMENT SYSTEM
+================================================
+
+--- 1. Employee Table ---
+ Emp_ID   Name Department  Salary
+    101   Aman         IT   55000
+    102   Riya         HR   48000
+    103  Karan         IT   62000
+    104   Neha    Finance   52000
+    105 Vikram         HR   46000
+
+--- 2. Basic DataFrame Information ---
+Shape (Rows, Columns): (5, 4)
+Column Names         : ['Emp_ID', 'Name', 'Department', 'Salary']
+
+First 3 Rows:
+ Emp_ID  Name Department  Salary
+    101  Aman         IT   55000
+    102  Riya         HR   48000
+    103 Karan         IT   62000
+
+--- 3. Salary Summary & Bonus Column ---
+Average Salary: 52600.00
+Highest Salary: 62000
+Lowest Salary : 46000
+
+Updated Table with 10% Bonus:
+ Emp_ID   Name Department  Salary  Bonus
+    101   Aman         IT   55000 5500.0
+    102   Riya         HR   48000 4800.0
+    103  Karan         IT   62000 6200.0
+    104   Neha    Finance   52000 5200.0
+    105 Vikram         HR   46000 4600.0
+
+Enter Department to search (IT / HR / Finance): IT
+
+--- Employees in 'IT' Department ---
+ Emp_ID  Name Department  Salary  Bonus
+    101  Aman         IT   55000 5500.0
+    103 Karan         IT   62000 6200.0
+```[cite: 3]

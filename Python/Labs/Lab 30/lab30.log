@@ -1,0 +1,38 @@
+================================================
+           STATISTICAL DATA ANALYSIS
+================================================
+
+--- Dataset ---
+Month      City  Units_Sold  Revenue
+  Jan     Delhi         120    40000
+  Jan      Pune          90    30000
+  Feb     Delhi         145    48000
+  Feb      Pune         105    34000
+  Mar     Delhi         170    56000
+  Mar      Pune         115    38000
+  Apr     Delhi         185    61000
+  Apr      Pune         130    43000
+
+--- Numerical Column Statistics ---
+Units_Sold -> Mean: 132.50 | Max: 185 | Min: 90
+Revenue -> Mean: 43750.00 | Max: 61000 | Min: 30000
+
+Select column (Units_Sold / Revenue): Revenue
+
+--- Summary for 'Revenue' ---
+Mean Value    : 43750.00
+Maximum Value : 61000
+Minimum Value : 30000
+
+--- Record with Highest Value ---
+Month         Apr
+City        Delhi
+Units_Sold    185
+Revenue     61000
+
+--- Record with Lowest Value ---
+Month          Jan
+City          Pune
+Units_Sold      90
+Revenue      30000
+```[cite: 5]
